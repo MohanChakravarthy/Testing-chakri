@@ -1,0 +1,42 @@
+Hi Team,
+
+We are introducing two initial QA AI skills aimed at streamlining our existing QA processes, reducing manual effort, and improving the way we leverage AI across our projects.
+
+1. QA Test Script Generation
+
+Generates automation test scripts by leveraging existing project knowledge from the repository, qTest test cases, and AI-DLC test cases. It is designed to understand and reuse existing project-specific keywords, locators, and automation patterns while generating scripts, helping maintain consistency with the existing framework and coding standards.
+
+2. QA Sign-off
+
+Designed to streamline QA sign-off activities by leveraging AI to simplify and improve the overall process.
+
+Getting Started & Resources
+
+The following resources are available to help you get started:
+
+- Skill Repository: [Repository Link]
+- QA Test Script Generation: [Confluence Link]
+- QA Sign-off: [Confluence Link]
+- Downloadable Skill Packages: Attached to this email.
+
+Feedback, Suggestions & New Opportunities
+
+These are the initial versions of the skills. While the core capabilities are in place, there is scope to further improve their stability, reliability, and maturity through actual project usage and continuous feedback.
+
+We encourage everyone to try them out and share their observations, including:
+
+- Feedback on the current functionality, usability, and areas for improvement.
+- Any issues, gaps, or limitations encountered during implementation.
+- Suggestions for enhancing the existing capabilities.
+- Other QA activities or areas within your projects where you feel significant manual effort is involved or additional time is being spent.
+
+The last point is particularly important. If you come across any repetitive activities, time-consuming processes, or areas where you think AI could add value, please bring them forward. We can evaluate those opportunities and work towards identifying and building suitable AI-driven solutions.
+
+Please use the respective Confluence pages to document your feedback, suggestions, and new ideas.
+
+The objective is to continuously evolve these skills based on real project needs, making them more stable, mature, and useful across our QA teams.
+
+Looking forward to everyone's feedback and contributions.
+
+Thanks,
+[Your Name]
