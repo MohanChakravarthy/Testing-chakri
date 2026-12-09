@@ -1,42 +1,38 @@
 Hi Team,
 
-We are introducing two initial QA AI skills aimed at streamlining our existing QA processes, reducing manual effort, and improving the way we leverage AI across our projects.
+We are sharing the initial versions of two QA AI skills aimed at streamlining our QA activities and improving the way we leverage AI in our day-to-day work.
 
 1. QA Test Script Generation
-
-Generates automation test scripts by leveraging existing project knowledge from the repository, qTest test cases, and AI-DLC test cases. It is designed to understand and reuse existing project-specific keywords, locators, and automation patterns while generating scripts, helping maintain consistency with the existing framework and coding standards.
+Helps generate automation test scripts based on test case requirements while leveraging existing project knowledge, reusable keywords, and locators to maintain consistency with project-specific automation standards.
 
 2. QA Sign-off
+Supports QA sign-off activities by leveraging AI to streamline the process and make it more efficient.
 
-Designed to streamline QA sign-off activities by leveraging AI to simplify and improve the overall process.
+Getting Started
 
-Getting Started & Resources
+The following resources are available for you to explore and get started:
 
-The following resources are available to help you get started:
-
-- Skill Repository: [Repository Link]
-- QA Test Script Generation: [Confluence Link]
-- QA Sign-off: [Confluence Link]
+- Skill Repository: [Add Repository Link]
+- QA Test Script Generation: [Add Confluence Link]
+- QA Sign-off: [Add Confluence Link]
 - Downloadable Skill Packages: Attached to this email.
 
-Feedback, Suggestions & New Opportunities
+Feedback & Ideas
 
-These are the initial versions of the skills. While the core capabilities are in place, there is scope to further improve their stability, reliability, and maturity through actual project usage and continuous feedback.
+These are the base versions of the skills, and we plan to continuously enhance them based on practical usage and team feedback.
 
-We encourage everyone to try them out and share their observations, including:
+We encourage everyone to try them out in their respective projects and share:
 
-- Feedback on the current functionality, usability, and areas for improvement.
-- Any issues, gaps, or limitations encountered during implementation.
-- Suggestions for enhancing the existing capabilities.
-- Other QA activities or areas within your projects where you feel significant manual effort is involved or additional time is being spent.
+- Feedback on the existing functionality and areas for improvement.
+- Any issues or gaps you encounter while using the skills.
+- New ideas, suggestions, or additional use cases that we can explore.
+- Opportunities to further improve and expand these skills.
 
-The last point is particularly important. If you come across any repetitive activities, time-consuming processes, or areas where you think AI could add value, please bring them forward. We can evaluate those opportunities and work towards identifying and building suitable AI-driven solutions.
+Please use the respective Confluence pages to share your feedback and suggestions. You can also pitch in new ideas for additional QA AI skills that could help reduce manual effort and improve our overall QA processes.
 
-Please use the respective Confluence pages to document your feedback, suggestions, and new ideas.
+Our goal is to keep iterating on these skills, making them more stable, reliable, and mature through continuous feedback and collaboration.
 
-The objective is to continuously evolve these skills based on real project needs, making them more stable, mature, and useful across our QA teams.
-
-Looking forward to everyone's feedback and contributions.
+Looking forward to your feedback and contributions!
 
 Thanks,
 [Your Name]
